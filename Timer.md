@@ -15,7 +15,7 @@ If you are in Execution Training mode, hit the sun icon. This will reveal the sc
 If you are in Casual BLD, simply click on the number pad.
 
 ### This scramble isn't in my preferred orientation.
-### I don't use DF as edge buffer/UFL as corner buffer.
+### I don't use DF as edge buffer/ULB as corner buffer.
 
 Head to the main screen, click the More icon on the upper right corner, and go to settings.
 You will be able to change your buffer pieces and orientations there.
