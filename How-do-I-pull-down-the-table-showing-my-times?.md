@@ -1,1 +1,0 @@
-You pull it down. Literally, scroll all the way to the top, and pull down hard.
