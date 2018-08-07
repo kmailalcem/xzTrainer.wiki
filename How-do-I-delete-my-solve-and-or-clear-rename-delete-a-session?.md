@@ -1,0 +1,1 @@
+Go to the respective tables and swipe left.
