@@ -25,3 +25,11 @@ If you use other methods for blindfolded solving and hope that xzTrainer support
 Please provide a brief summary of how the method works, which buffer pieces are required, and what makes a comfortable and/or uncomfortable cycle break.
 
 3-style users: Please see [the main page](https://github.com/kmailalcem/xzTrainer#a-note-on-3-style) for more info.
+
+### I really hope that X is taken as a target before Y.
+You can customize the order in the "Order Priority Myself" page and turn on "Apply".
+This will allow you to go into each point of cycle break and customize your own order.
+This list is central to memo generation, so while a custom order is applied, you won't be able to switch buffers.
+You also wouldn't be able to enable or disable any memo options.
+
+If you wish to reset your ordering to the one determined by the options you turned on, tap "Reset".
