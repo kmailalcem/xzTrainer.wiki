@@ -11,7 +11,12 @@ You can create a new session by pressing "+".
 
 Go to the respective tables and swipe left.
 
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/delete_solve.png" height=500>
 
 ### How do I pull down the table showing my times?
 
 You pull it down. Literally, scroll all the way to the top, and pull down hard.
+
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/pull_down.png" height=500>
+
+This far should be more than enough.
