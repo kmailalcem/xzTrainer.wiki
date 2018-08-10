@@ -10,7 +10,7 @@ Tap on the style you are interested in looking.
 This will take you to a page with descriptions at the top describing what this option does. 
 The bottom of the page will tell you exactly what this option does.
 
-<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/description.png" height=500><img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/description.png" height=500>
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/description.png" height=500> <img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/description2.png" height=500>
 
 ### How do I interpret this table?
 The first column means where the letter pair starts (e.g. C), and the second column is the pieces that are promoted and considered first when the previous cycle ended with C. "First" means we are looking at the beginning of a letter pair.
