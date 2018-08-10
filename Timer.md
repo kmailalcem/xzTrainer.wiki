@@ -20,7 +20,11 @@ If you are in Casual BLD, simply click on the number pad.
 Head to the main screen, click the More icon on the upper right corner, and go to settings.
 You will be able to change your buffer pieces and orientations there.
 
-### What letter scheme is this? This makes no sense.
+### What letter scheme is this? It makes no sense.
 
 Head to the main screen, click the More icon on the upper right corner, go to settings, and click "Edit".
 You may choose between two of the most popular letter schemes, and/or edit your own by clicking on the individual stickers.
+
+### I wish I could scramble in WCA orientation despite using yellow top and red front.
+
+You can switch on the "Scramble in WCA Orientation" option in either settings or memo generation settings page.
