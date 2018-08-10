@@ -20,7 +20,7 @@ The higher the priority, the earlier the pieces listed are considered in a "pref
 Scroll down to the bottom of the page, and tap "Order Priority Myself". You will see a detailed list of which pieces come before or after which piece, given each and every spot where the letter pair starts.
 
 ### I don't use any of these methods.
-We are looking to expand the methods too.
+We are looking to expand the library of methods too.
 If you use other methods for blindfolded solving and hope that xzTrainer support them, you can raise an issue on GitHub requesting it to be added.
 Please provide a brief summary of how the method works, which buffer pieces are required, and what makes a comfortable and/or uncomfortable cycle break.
 
