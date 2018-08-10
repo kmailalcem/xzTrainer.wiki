@@ -19,7 +19,7 @@ This page is made for common issues that might occur and should be updated prett
 
 - Clean-up code
 
-- (secret features)
+- (secret features ≧◡≦)
 
 ## Support Me
 
