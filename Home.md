@@ -23,4 +23,4 @@ Your donation will motivate me to actively maintain xzTrainer and keep it alive.
 
 Any amount is appreciated and thank you very much!
 
-[Make a Donation](paypal.me/kmailalcem)
+[Make a Donation](https://paypal.me/kmailalcem)
