@@ -12,6 +12,15 @@ This page is made for common issues that might occur and should be updated prett
 
 [Other FAQ](https://github.com/kmailalcem/xzTrainer/wiki/Other)
 
+[Actual FAQ](https://github.com/kmailalcem/xzTrainer/wiki/Actual-FAQ)
+
+## Next Up
+- Fixing issues with keyboard covering letter scheme entries
+
+- Clean-up code
+
+- (secret features)
+
 ## Support Me
 
 If you hated xzTrainer, please tell me and I'll try my best to improve.
