@@ -22,4 +22,4 @@ This means that there is nothing to cover the cost of Apple Developer Program of
 
 If you would like to help out, awesome; your donation will motivate me to actively maintain xzTrainer and keep it alive. If not, that's totally fine too; it doesn't make you a bad person. Just share your love and show your support for xzTrainer :)
 
-[Make a Donation](https://paypal.me/kmailalcem)
+[Make a PayPal Donation](https://paypal.me/kmailalcem)
