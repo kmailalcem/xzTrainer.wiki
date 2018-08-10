@@ -2,9 +2,13 @@
 
 Hold "Time" until you see "Ready". This should take 0.55 seconds. Then release the button. To stop the timer, simply tap the space around your time.
 
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/ready.png" height=500>
+
 ### How do I skip this scramble?
 
 Hit the "+" on the right-hand side of the screen, and click the arrow.
+
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/generic_screenshot.png" height=500>
 
 ### I prefer using a Stackmat timer. How do I manually enter my time?
 
@@ -20,10 +24,18 @@ If you are in Casual BLD, simply click on the number pad.
 Head to the main screen, click the More icon on the upper right corner, and go to settings.
 You will be able to change your buffer pieces and orientations there.
 
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/settings.png" height=500>
+
 ### What letter scheme is this? It makes no sense.
 
 Head to the main screen, click the More icon on the upper right corner, go to settings, and click "Edit".
 You may choose between two of the most popular letter schemes, and/or edit your own by clicking on the individual stickers.
+
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/ls_portrait.png" height=500>
+
+If working vertically isn't intuitive, you could switch to landscape:
+
+<img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/ls_landscape.png" width=500>
 
 ### I wish I could scramble in WCA orientation despite using yellow top and red front.
 
