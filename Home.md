@@ -20,6 +20,6 @@ If you liked it and improved your 3BLD by using xzTrainer, please consider makin
 Even though I do not intend to make money through xzTrainer, this is my first and only app in the App Store right now under the Apple Developer Program.
 This means that there is nothing to cover the cost of Apple Developer Program of $99 a year.
 Your donation will motivate me to actively maintain xzTrainer and keep it alive.
-Any amount is appreciated.
+Any amount is appreciated and thank you very much!
 
 [Make a Donation](paypal.me/kmailalcem)
