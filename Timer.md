@@ -4,6 +4,10 @@ Hold "Time" until you see "Ready". This should take 0.55 seconds. Then release t
 
 <img src="https://github.com/kmailalcem/xzTrainer/blob/master/screenshots/ready.png" height=500>
 
+### What does the letters in parentheses mean?
+
+They are edge flips and corner twists. For corner twists, a letter alone means a clockwise rotation would solve the corner, and a letter followed by a ' (e.g. A') means an(a) anti(counter)-clockwise rotation.
+
 ### How do I skip this scramble?
 
 Hit the "+" on the right-hand side of the screen, and click the arrow.
