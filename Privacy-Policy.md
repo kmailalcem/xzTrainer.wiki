@@ -1,0 +1,1 @@
+xzTrainer is run entirely offline with no third-party involvement, hence we neither store nor use any form of data from you.
